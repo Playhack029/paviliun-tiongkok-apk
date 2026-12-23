@@ -1,0 +1,9 @@
+{
+  "appId": "com.ridho.paviliuntiongkok",
+  "appName": "Paviliun Tiongkok 3D",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
